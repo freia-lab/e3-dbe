@@ -10,6 +10,7 @@
 core.*
 *-loc/*.Makefile
 dbe/*.Makefile
+dbe/O.*
 cellMods/
 testMods*/
 *PVs.list
